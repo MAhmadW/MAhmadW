@@ -11,6 +11,6 @@ I’m an early adopter of AI tools. I founded **[Bezaar](https://bezaar.ai/)** t
 
 At **Dal**, I build software for financial institutions. Before that, I worked at **Careem** and **Kollegio AI**.
 
-<p align="center"><samp><a href="https://bezaar.ai/">Bezaar</a> · <a href="https://blog.mahmadw.com/">Blog</a> · <a href="https://www.linkedin.com/in/mahmadw/">LinkedIn</a></samp></p>
+<p align="center"><samp><a href="https://mahmadw.com/">Me</a> · <a href="https://bezaar.ai/">Bezaar</a> · <a href="https://blog.mahmadw.com/">Blog</a> · <a href="https://www.linkedin.com/in/mahmadw/">LinkedIn</a></samp></p>
 
 <!-- Ahmad Waseem. Review when a role, link or product direction changes. -->
